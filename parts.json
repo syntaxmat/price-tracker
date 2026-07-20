@@ -1,0 +1,18 @@
+{
+  "AMD Ryzen 7 9800X3D": {
+    "url": "https://www.canadacomputers.com/en/amd-desktop-processors/264908/amd-ryzen-7-9800x3d-8-core-4nm-am5-104mb-cache-120w-zen-5-cpu-100-100001084wof.html",
+    "target_price": 615
+  },
+  "Corsair Vengeance DDR5 32 GB": {
+    "url": "https://www.canadacomputers.com/en/desktop-memory/255807/corsair-vengeance-rgb-32gb-2x16gb-ddr5-6000mhz-cl36-udimm-cmh32gx5m2e6000z36.html",
+    "target_price": 400
+  },
+  "ASUS Prime Radeon RX 9070 XT": {
+    "url": "https://www.canadacomputers.com/en/powered-by-amd/267968/asus-prime-radeon-rx-9070-xt-oc-edition-gddr6-triple-fans-prime-rx9070xt-o16g.html",
+    "target_price": 925
+  },
+  "WD_BLACK 2TB SN850X NVMe": {
+    "url": "https://www.newegg.ca/western-digital-2tb-black-sn850x-nvme/p/N82E16820250247",
+    "target_price": 400
+  }
+}
