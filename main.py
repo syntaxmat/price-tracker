@@ -21,9 +21,6 @@ if DISCORD_WEBHOOK_URL is None:
     print("⚠️ CRITICAL WARNING: DISCORD_WEBHOOK_URL is returning None!")
     print(f"Make sure your .env file exists inside: {BASE_DIR}")
 
-
-
-
 def load_tracked_parts():
     # Check if the json file exists to prevent a crash if it gets deleted
     if not os.path.exists("parts.json"):
