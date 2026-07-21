@@ -3,6 +3,7 @@ import cloudscraper
 import requests
 import json
 import os
+from sys import exit
 from dotenv import load_dotenv
 
 # 1. Get the exact folder path where main.py is currently sitting
