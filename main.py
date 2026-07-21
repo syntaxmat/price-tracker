@@ -3,6 +3,16 @@ import cloudscraper
 import requests
 import json
 import os
+from dotenv import load_dotenv
+
+# 1. Get the exact folder path where main.py is currently sitting
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+# 2. Build the absolute path to your local hidden .env file
+ENV_PATH = os.path.join(BASE_DIR, ".env")
+
+# 3. Explicitly tell load_dotenv exactly where to look for your keys
+load_dotenv(ENV_PATH)
 
 DISCORD_WEBHOOK_URL = os.getenv("DISCORD_WEBHOOK_URL")
 
