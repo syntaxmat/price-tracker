@@ -10,6 +10,16 @@ bot = commands.Bot(command_prefix="!", intents=intents)
 
 # Find the exact path to parts.json in your project directory
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+# 2. Calculate the absolute path to your hidden .env file
+ENV_PATH = os.path.join(BASE_DIR, ".env")
+
+# 3. Force load_dotenv to read the safe file directly
+load_dotenv(dotenv_path=ENV_PATH)
+
+# 4. Extract the bot token securely from memory
+BOT_TOKEN = os.getenv("DISCORD_BOT_TOKEN")
+
 JSON_PATH = os.path.join(BASE_DIR, "parts.json")
 
 def save_to_json(part_name, url, target_price):
