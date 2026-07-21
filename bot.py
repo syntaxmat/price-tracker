@@ -91,7 +91,7 @@ async def add_part(ctx, part_name: str, url: str, target_price : float, website 
         await ctx.send(f"❌ Error adding item: {e} - Make sure the !add syntax looks like this: !add part_name url target_price website")
 
 @bot.command(name="remove")
-async def remove_part(ctx, part_name: str):
+async def remove_part(ctx, *, part_name: str):
     """Command syntax: !remove "Item Name" """
     try:
         remove_from_json(part_name)
