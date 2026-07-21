@@ -85,7 +85,7 @@ async def on_ready():
 async def add_part(ctx, part_name: str, url: str, target_price : float, website : str):
     """Command syntax: !add "Item Name" URL Price"""
     try:
-        save_to_json(part_name, url, target_price, website)
+        save_to_json(part_name, url, target_price)
         await ctx.send(f"✅ Successfully added **{part_name}** to your tracking list! Target: ${target_price}")
     except Exception as e:
         await ctx.send(f"❌ Error adding item: {e} - Make sure the !add syntax looks like this: !add part_name url target_price")
