@@ -95,6 +95,10 @@ async def show_list(ctx):
     except Exception as e:
         await ctx.send(f"❌ Error listing items: {e}")
 
-
-BOT_TOKEN = os.getenv("BOT_TOKEN")
-bot.run(BOT_TOKEN)
+# 5. Debug Safety Check: Catch a None value BEFORE running the bot
+if BOT_TOKEN is None:
+    print("⚠️ CRITICAL WARNING: DISCORD_BOT_TOKEN is returning None inside bot.py!")
+    print(f"Please check that 'DISCORD_BOT_TOKEN=' is spelled correctly inside: {ENV_PATH}")
+else:
+    # 6. Run the bot engine safely using the loaded token variable
+    bot.run(BOT_TOKEN)
