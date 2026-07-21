@@ -51,7 +51,7 @@ DISCORD_BOT_TOKEN=your_secret_application_bot_token
 ```
 
 ### 4. Create local database
-Create an empty text file named `parts.json` in the same directory. The bot will automatically populate its structure when your first command is issued.
+Rename the template file `parts.example.json` to `parts.json`. The application will automatically read this file and populate it dynamically as you issue Discord commands.
 
 ---
 
