@@ -144,3 +144,4 @@ def monitor_prices():
             print("No discount yet.\n")
 
 monitor_prices()
+exit(0)
