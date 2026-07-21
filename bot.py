@@ -82,7 +82,7 @@ async def on_ready():
     print(f"🤖 Bot is online as {bot.user.name}!")
 
 @bot.command(name="add")
-async def add_part(ctx, part_name: str, url: str, target_price : float, website : str):
+async def add_part(ctx, part_name: str, url: str, target_price : float):
     """Command syntax: !add "Item Name" URL Price"""
     try:
         save_to_json(part_name, url, target_price)
