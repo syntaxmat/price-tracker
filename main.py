@@ -16,6 +16,12 @@ load_dotenv(ENV_PATH)
 
 DISCORD_WEBHOOK_URL = os.getenv("DISCORD_WEBHOOK_URL")
 
+# SAFETY GUARD
+if DISCORD_WEBHOOK_URL is None:
+    print("⚠️ CRITICAL WARNING: DISCORD_WEBHOOK_URL is returning None!")
+    print(f"Make sure your .env file exists inside: {BASE_DIR}")
+
+
 
 
 def load_tracked_parts():
