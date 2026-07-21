@@ -2,6 +2,7 @@ import discord
 from discord.ext import commands
 import json
 import os
+from dotenv import load_dotenv
 
 # Initialize the bot with a command prefix (e.g., !add)
 intents = discord.Intents.default()
